@@ -1,0 +1,28 @@
+# Model checkpoints / weights — never commit
+adapters_qwen05_baseline/
+adapters_smollm360_baseline/
+qwen05_finetuned_merged/
+smollm360_finetuned_merged/
+*.safetensors
+*.bin
+*.pt
+
+# Data files
+train.jsonl
+valid.jsonl
+
+# Eval outputs / run logs
+evalplus_results/
+*.log
+Qwen2-0.5B-fp16.txt
+SmolLM2-360M-fp16.txt
+
+# Empty/unrelated
+MCP.ipynb
+
+# Python / editor / OS
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
